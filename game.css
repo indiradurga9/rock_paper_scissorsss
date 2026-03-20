@@ -1,0 +1,64 @@
+.container{
+    background-image: linear-gradient(#cc825a,#cf7e53,#c25d27);
+    height: 100vh;
+    width: 45%;
+    min-width:500px;
+    text-align: center;
+    padding: 40px 30px;
+    position:absolute;
+    transform:translate(-50%,-50%);
+    top: 50%;
+    left: 50%;
+    border-radius: 10px;
+    box-shadow:0 15px 25px rgba(0,0,0,0.15);
+}
+.score-card{
+    background-color: white;
+    border-radius: 8px;
+    margin:28px
+}
+.text{
+    font-family: Roboto;
+    text-align: right;
+    margin-right: 20px;
+}
+.btn1{
+    background-color: #ebb238;
+    border:none;
+    border-radius: 120px;
+    padding: 20px;
+    font-size: 50px;
+    height: 100px;
+    width: 100px;
+    outline: none;
+    cursor: pointer;
+}
+.para{
+    text-align: center;
+    margin-top: 30px;
+} 
+.weapons{
+    width: 90%;
+    margin: auto;
+    direction: flex;
+    justify-content: space-around;
+}
+.scores,.details{
+    font-family: 'Poppins',sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+#result{
+    width: 180px;
+    padding: 10px 0;
+    margin:30px auto;
+    font-weight:600;
+    letter-spacing:0.5px;
+}
+#user_choice,#computer_choice{
+    font-weight:400;
+    margin-bottom:10px;
+}
+span{
+    font-weight: 600;
+}

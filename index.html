@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <title>Game</title>
+    <head>
+        <link rel="stylesheet" href="game.css">
+          <script src="https://kit.fontawesome.com/c03e6590f3.js" crossorigin="anonymous"></script>
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+          
+        </head>
+    <body>
+        <div class="container d-flex flex-column justify-content-center">
+             <div class="score-card">
+                <p class="text">Computer:<span  id="computer_score">0</span></p>
+                <p class="text">user:<span id="user_score">0</span></p>
+                <div class="weapons">
+                    <button class="btn1" id="btn1"> 
+                    <i class="far fa-hand-rock btn-icon"></i> 
+                    </button>
+                    <button class="btn1" id="btn2">
+                       <i class="far fa-hand-paper btn-icon"></i>     
+                    </button>
+                    <button class="btn1" id="btn3">
+                       <i class="far fa-hand-scissors btn-icon"></i>     
+                    </button>
+                </div>
+                <div class="para">
+                    <p id="user_choice"></p>
+                    <p id="comp_choice"></p>
+                    <p id="result"></p>
+                </div>
+        </div>
+        <script src="game.js"></script>
+    </body>
+
+</html>
